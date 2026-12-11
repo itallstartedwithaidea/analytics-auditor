@@ -1712,7 +1712,7 @@ async function runVisionScan(){
       +'- tracked: Yes, No, or Partial (based on existing tracking in HTML)\n\n'
       +'Be thorough. Find at least 10 elements if they exist. Return ONLY the JSON array.';
 
-    var resp=await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:generateContent?key='+key,{
+    var resp=await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?key='+key,{
       method:'POST',headers:{'Content-Type':'application/json'},
       body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{temperature:0.2,maxOutputTokens:16384}})
     });

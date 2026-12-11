@@ -2,6 +2,11 @@
 
 All notable changes to the Marketing Analytics Auditor will be documented in this file.
 
+## [Unreleased] — 2026-12-10
+
+### Changed
+- The AI scan uses `gemini-3.8-flash`.
+
 ## [3.1.0] — 2026-02-15
 
 ### Added
