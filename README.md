@@ -98,7 +98,7 @@ For every issue found, generates:
 
 ### Phase 5: AI Page Vision ✅ Live
 
-Gemini 2.0 Flash analyzes webpage HTML to identify every trackable interactive element:
+Gemini 3.6 Flash analyzes webpage HTML to identify every trackable interactive element:
 - Forms, CTAs, navigation, ecommerce elements, engagement widgets, conversion elements
 - Maps each to a recommended GA4 event name with parameters
 - Shows priority (Critical/High/Medium/Low) and tracked status (Yes/Partial/No)
@@ -177,7 +177,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines. The easiest ways to contr
 - [x] Phase 2: GA4 Admin API property audit (40-point checklist)
 - [x] Phase 3: Pixel & CAPI detection (integrated into page scanner)
 - [x] Phase 4: Remediation engine (dataLayer, CAPI, Enhanced Conversions, Consent Mode)
-- [x] Phase 5: AI page vision (Gemini 2.0 Flash event discovery)
+- [x] Phase 5: AI page vision (Gemini 3.6 Flash event discovery)
 
 ---
 
